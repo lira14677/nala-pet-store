@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<rect width="800" height="600" fill="#fbcfe8"/>
+<circle cx="650" cy="105" r="150" fill="#ffffff" opacity="0.35"/>
+<circle cx="105" cy="520" r="180" fill="#ffffff" opacity="0.28"/>
+<text x="400" y="255" text-anchor="middle" font-size="150">🧸</text>
+<text x="400" y="395" text-anchor="middle" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#25312b">Peluche</text>
+<text x="400" y="455" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" fill="#be185d">suave</text>
+<text x="400" y="535" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="3" fill="#526159">NALA PET STORE</text>
+</svg>
